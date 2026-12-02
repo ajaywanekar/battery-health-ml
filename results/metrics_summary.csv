@@ -1,0 +1,5 @@
+model,rmse_pct,mae_pct,r2
+XGBoost,3.127,2.73,0.862
+Random Forest,3.211,2.72,0.862
+Linear Regression,3.319,3.081,0.871
+Gaussian Process,3.714,2.872,0.814
