@@ -19,7 +19,7 @@ cycles it has left lets operators plan replacement and maintenance before a cell
 - **RUL:** mean absolute error of **20.5 cycles** when predicting at 50% and 75% of each battery's life (cells reached end of life after 97–125 cycles).
 - **Uncertainty:** the calibrated Gaussian Process 95% band contains the true SOH for **92%** of cycles, but it is wide (±16 points on average) because only four cells are available to learn from.
 
-Interactive dashboard: [`results/dashboard.html`](results/dashboard.html). It shows each battery's health trend, the predictions, the uncertainty band and the RUL checks.
+**Live dashboard:** https://ajaywanekar.github.io/battery-health-ml/results/dashboard.html (source: [`results/dashboard.html`](results/dashboard.html)). It shows each battery's health trend, the predictions, the uncertainty band and the RUL checks.
 
 ## Data
 
