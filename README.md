@@ -7,6 +7,8 @@ Every result is measured on a battery the model **never saw in training**.
 Why it matters: in Battery Energy Storage Systems (BESS) and EVs, knowing how healthy each cell is and how many
 cycles it has left lets operators plan replacement and maintenance before a cell fails.
 
+![Predicted vs measured State of Health for each held-out battery](docs/soh_predictions.png)
+
 ## Results (leave-one-battery-out, 4 cells, 636 discharge cycles)
 
 | Model | SOH RMSE (percentage points) | SOH MAE | R² |
@@ -60,6 +62,10 @@ pip install -r requirements.txt
 python src/extract_features.py     # -> data/features.csv
 python src/train_evaluate.py       # -> results/*.csv
 python src/dashboard.py            # -> results/dashboard.html
+python src/plots.py                # -> docs/soh_predictions.png
+pip install pytest && pytest -q    # unit tests (no data needed)
 ```
 
-Author: Ajay Devidas Wanekar (M.Tech Energy Science and Technology, IIT Hyderabad)
+Tests run automatically on GitHub Actions for every push.
+
+Author: Ajay Devidas Wanekar (M.Tech Energy Science and Technology, IIT Hyderabad). Licence: MIT.
